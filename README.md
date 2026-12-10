@@ -1,4 +1,4 @@
-# FABRICATION-OF-A-MOULD-USING-SOFT-LITHOGRAPHY
+
 EXPERIMENT NO. 5 FABRICATION OF A MOULD USING SOFT LITHOGRAPHY (study experiment)
 
 ## Aim
@@ -38,10 +38,26 @@ A typical PDMS microfluidic device is bonded to glass or another substrate to en
 7.	Complete the observation table and review questions.
 
 ## Observation / study record
-<img width="845" height="300" alt="image" src="https://github.com/user-attachments/assets/0eba6ab2-02b6-4897-8724-a9679a4e60a2" />
+| Stage / Parameter | Observation |
+|---|---|
+| Master mould material and pattern |Silicon wafer containing patterned SU-8 straight microchannels (width: 500 µm, height: 100 µm) |
+| PDMS base : curing-agent ratio | 10:1 (w/w), producing a uniformly mixed PDMS solution |
+| Mixing method studied |Manual stirring until the base and curing agent were evenly blended|
+| Degassing purpose | Trapped air bubbles removed to obtain a more uniform PDMS mixture |
+| Casting method | PDMS mixture spread evenly across the master mould, covering the channel pattern |
+| Curing condition stated in source manual | 70°C for 1 hour in a hot-air oven |
+| Demoulding method |	Cured PDMS layer separated carefully, retaining the replicated microchannel pattern |
+| Inlet / outlet formation | Circular inlet and outlet ports formed at the two channel ends using a biopsy punch|
+| Bonding method studied | 	PDMS replica attached to a glass substrate to form an enclosed microfluidic channel |
+| Flow-test observation | Coloured water travelled through the channel, indicating successful fluid passage |
+| Defects identified (bubbles, collapse, leakage, blockage) |Possible air pockets and incomplete bonding observed as defects to be checked during inspection |
 
 ## Output to be attached
-A labelled process-flow diagram or a set of stage-wise images showing master mould, PDMS mixing/degassing, casting, curing, demoulding, port punching, bonding and flow testing.
+
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/1e826441-b7e9-4d2b-b15b-12e2fa4106c9" />
+
+
+
 
 ## Result
 The principle and process sequence of PDMS soft lithography were studied, and the nominal geometry and key fabrication stages of a straight microfluidic channel were documented.
